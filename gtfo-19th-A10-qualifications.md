@@ -8,7 +8,7 @@
 - Cold startup (<10 min)
 - Airfield Operations - Taxi, Take-Off, Break Pattern Landing
 - Formation - Hold Combat Spread Formation, Right Wing/Left Wing
-- Radio Usage - Good Radio Comms During Airfield Ops, Bra Calls, Callsigns
+- Radio Usage - Good Radio Comms During Airfield Ops, BRAA Calls, Callsigns
 - Basic Autopilot Use - Attitude, Altitude Hold
 - Waypoint Navigation and Basic HSD Use
 - Countermeasures Employment

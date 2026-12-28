@@ -2,7 +2,7 @@
 
 ## MiG-29 Wingman (WM) Qualification
 
-### BASIC AIRMENSHIP
+### BASIC AIRMANSHIP
 
 - Required Mods, SRS installed
 - Cold startup (<10 min)
@@ -24,4 +24,4 @@
 
 - Select A2G Mode And Weapons
 - Navigate to Target Using Waypoints
-- Weapons Employment - Rockets (S-5,S-8,S-24) and Bombs (FAB-XXX)
+- Weapons Employment - Rockets (S-5, S-8, S-24) and Bombs (FAB-XXX)

@@ -2,7 +2,7 @@
 
 ## Mi-24 Wingman (WM) Qualification
 
-### BASIC AIRMENSHIP
+### BASIC AIRMANSHIP
 
 - Required Mods, SRS installed
 - Cold startup (<10 min)
@@ -22,4 +22,4 @@
 
 - Select A2G Mode And Weapons
 - Usage and set up of Pilot gunsight
-- Weapons Employment - Guns (GSh-30K), Rockets (S-5,S-8,S-24), and Missiles (9K114)
+- Weapons Employment - Guns (GSh-30K), Rockets (S-5, S-8, S-24), and Missiles (9K114)

@@ -10,11 +10,11 @@ Perform cold and dark startup. Select and load DTC. Configure radios and weapon 
 
 **Airfield operations**
 
-Taxi, take-off, landing (aero breaking and thrust reverser usage)
+Taxi, take-off, landing (aerobraking and thrust reverser usage)
 
 **Basic navigation**
 
-Fly designated route at operating altitudes. Demonstrate low level formation flying (close formation).
+Fly designated route at operating altitudes. Demonstrate low-level formation flying (close formation).
 
 **Radio usage**
 
@@ -22,7 +22,7 @@ Minimal radio communication, missions are executed as pre-briefed, communication
 
 ### Basic weapon employment
 
-**Demonstrate proficiency in employing following weapons:**
+**Demonstrate proficiency in employing the following weapons:**
 
 - AKAN 30/55 gun pods
   - standard pop-up dive
@@ -33,7 +33,7 @@ Minimal radio communication, missions are executed as pre-briefed, communication
 
 ### Combat effectiveness
 
-Execute a simulated combat mission with M/71 HD bombs flying at operational altitudes. Successful landing at designated road base is required. Effective weapon release must be achieved.
+Execute a simulated combat mission with M/71 HD bombs flying at operational altitudes. Successful landing at a designated road base is required. Effective weapon release must be achieved.
 
 Mission plan will be provided (DTC File).
 
@@ -41,13 +41,14 @@ Mission plan will be provided (DTC File).
 
 ### Intermediate weapon employment
 
-- **Demonstrate proficiency in employing following weapons:**
+**Demonstrate proficiency in employing the following weapons:**
+
 - M/71 bombs LD
   - BOMB PLAN
   - BOMB DYK
   - BOMB RR
 - RB-75
-  - ALL 4 missiles must be released in single pass with adequate effect
+  - ALL 4 missiles must be released in a single pass with adequate effect
 - RB-04E
   - weapon release against designated radar target with effect
 
@@ -65,7 +66,7 @@ Be familiar and competent in QFE calculations from MAP data (altitudes and known
 
 Candidate must demonstrate ability to execute Time-on-Target strike using M/71 HD bombs flying at operational altitudes.
 
-Effective weapon release must be achieved with +- 30 seconds of planned time.
+Effective weapon release must be achieved within +/- 30 seconds of planned time.
 
 Mission plan will be provided (DTC File).
 
@@ -73,17 +74,17 @@ Mission plan will be provided (DTC File).
 
 ### Flight planning
 
-Should be able to create effective mission plan that can be effectively executed within aircraft limitation with ALL weapon types.
+Should be able to create an effective mission plan that can be effectively executed within aircraft limitations with ALL weapon types.
 
 ### All weather proficiency
 
-Must be able to execute Time-on-Target penetration strike in conditions of reduced visibility (rain) at night with MK/71 HD bombs.
+Must be able to execute Time-on-Target penetration strike in conditions of reduced visibility (rain) at night with M/71 HD bombs.
 
-Effective weapon release must be achieved with +- 15 seconds of planned time.
+Effective weapon release must be achieved within +/- 15 seconds of planned time.
 
 ### Advanced weapons usage
 
-Demonstrate ability to use ALL weapons available on the airframe (includes RB-15F and BK-90 planning). Advanced TOT planning included.
+Demonstrate ability to use ALL weapons available on the airframe (includes RB-15F and BK-90 planning). Advanced ToT planning included.
 
 Excludes effective usage of RB-05A missile.
 

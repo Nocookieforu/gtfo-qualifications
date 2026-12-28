@@ -1,6 +1,6 @@
 # GTFO 449th F-4E Qualification
 
-## F4E Phantom II Wingman (WM) Qualification
+## F-4E Phantom II Wingman (WM) Qualification
 
 ### Basic Airmanship
 
@@ -8,7 +8,7 @@
 - Cold startup (<10 min)
 - Airfield Operations - Taxi, Take-Off, Break Pattern Landing
 - Formation - Hold Combat Spread Formation, Right Wing/Left Wing
-- Radio Usage - Good Radio Comms During Airfield Ops, Bra Calls, Callsigns
+- Radio Usage - Good Radio Comms During Airfield Ops, BRAA Calls, Callsigns
 - Basic Autopilot Use - Attitude, Altitude Hold
 - Waypoint and TACAN Navigation
 - Countermeasures Employment

@@ -2,7 +2,7 @@
 
 ## Mi-8 Wingman (WM) Qualification
 
-### BASIC AIRMENSHIP
+### BASIC AIRMANSHIP
 
 - Required Mods, SRS installed
 - Cold startup (<10 min)
@@ -22,5 +22,5 @@
 
 - Select A2G Mode And Weapons
 - Usage and set up of Pilot gunsight
-- Weapons Employment - Rockets (S-5,S-8,S-24), and Missiles (9K114)
+- Weapons Employment - Rockets (S-5, S-8, S-24), and Missiles (9K114)
 - Door Gunner Employment - (RoE, Fields of Fire)

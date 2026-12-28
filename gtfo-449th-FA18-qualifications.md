@@ -39,7 +39,7 @@
 - CONSISTENT RADIO COMMUNICATIONS DURING FLIGHT IN ACCORDANCE WITH GTFO STANDARDS
 - BEARING RANGE & ALTITUDE CALLS
 
-**AIR-to-AIR REFUELING:**
+**AIR-TO-AIR REFUELING:**
 
 - LOCATE & SAFELY REJOIN WITH THE TANKER
 - ESTABLISH REFUELING OPERATIONS
@@ -88,14 +88,14 @@
 
 **HARM AS SENSOR:**
 
-- SETUP AGM-88 HARM INTO TARGET OF OPPORTUNITY MODE
+- SET UP AGM-88 HARM INTO TARGET OF OPPORTUNITY MODE
 - USE HARM HUD SYMBOLOGY TO LOCATE AND MARK TARGET WITH TPOD
 
 **CCIP WEAPON EMPLOYMENT:**
 
 ARMING AND EMPLOYMENT OF:
 
-- Mk.80 SERIES UNGUIDED BOMBS
+- Mk 80 SERIES UNGUIDED BOMBS
 - 2.75" HYDRA 70 ROCKETS
 - 5" ZUNI ROCKETS
 
@@ -128,7 +128,7 @@ ARMING AND EMPLOYMENT OF:
 
 **COMMUNICATION**:
 
-- AIR-TO-AIR REFUELING: Gather flight information and lead flight to an appropriate aerial tanker safely and expeditiously, each ship in the flight will take on no-less-than 2,000 lbs. of fuel; once the flight has finished refueling, depart the tanker safely and expeditiously.
+- AIR-TO-AIR REFUELING: Gather flight information and lead flight to an appropriate aerial tanker safely and expeditiously, each ship in the flight will take on no less than 2,000 lbs. of fuel; once the flight has finished refueling, depart the tanker safely and expeditiously.
 - AIRFIELD OPS (landing): Gather flight information and lead flight from "inbound" radio call until "kiss off" call for the overhead break, *correct radio calls required*.
 
 ### HOP 5 -

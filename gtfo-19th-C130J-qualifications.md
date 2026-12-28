@@ -11,15 +11,15 @@ You are able to meet the basic requirements outlined in the knowledge base artic
 - Start-up
 - Taxi
 - Take-off
-- Traffic Pattern/straight in approaches
-  - 180knots Downwind
+- Traffic Pattern/straight-in approaches
+  - 180 knots Downwind
   - Standard rate turns
-  - 140knots base(weight dependent)
+  - 140 knots base (weight dependent)
 - Landing
 - Shut-down
 - Radio Communications
   - Towered and Untowered
-- Land based or GPS navigation from point to point.
+- Land-based or GPS navigation from point to point.
 - Either engine failure or IIMC Emergency procedure
-- Cargo Loading and un-loading operations(Not Airdrop just loading and unloading cargo)
+- Cargo Loading and unloading operations (Not Airdrop, just loading and unloading cargo)
   - Do not load out of weight or out of CG.

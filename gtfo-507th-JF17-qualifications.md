@@ -37,7 +37,7 @@
 
 ### SEAD
 
-***"We lead with SEAD"*** is our motto. The JF-17 is an excellent SEAD platform in DCS, and therefore 507th needs to excel in SEAD operations. All JF-17 pilots must be capable of performing SEAD tasks.
+***"We lead with SEAD"*** is our motto. The JF-17 is an excellent SEAD platform in DCS, and therefore the 507th needs to excel in SEAD operations. All JF-17 pilots must be capable of performing SEAD tasks.
 
 - SEAD flight patterns: Racetrack and Chainsaw
 - Basic knowledge of SAM types and effective ranges
@@ -60,7 +60,7 @@ Element leads must be able to self protect and protect their element.
 ### A2G Combat
 
 - CCIP and CCRP employment of Dumb bombs
-- Laser-guided bombs (GBU-12, LS6-100)
+- Laser-guided bombs (GBU-12, LS-6-100)
 - LS-6/GB-6 Glide Bombs TOO and PP
 - Direct attack weapons: A/G gun, rockets
 
@@ -78,7 +78,7 @@ Element leads must be able to self protect and protect their element.
 - Radio calls for flight, element, and solo in all situations
 - Navigation - Waypoint, TACAN, ILS
 - ILS Landing
-- A2A Refueling
+- Air-to-Air Refueling
 
 ### A2A Combat
 
